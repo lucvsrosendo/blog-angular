@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply min-h-screen bg-zinc-50 text-zinc-950 antialiased transition-colors duration-300 dark:bg-zinc-950 dark:text-zinc-50;
+  }
+
+  a,
+  button,
+  input {
+    @apply outline-none;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible {
+    @apply ring-2 ring-cyan-500 ring-offset-2 ring-offset-zinc-50 dark:ring-offset-zinc-950;
+  }
+}
